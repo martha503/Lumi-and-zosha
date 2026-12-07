@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Words ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Lumi & Zosha ♡
+        </a>
+
+        <button class="menu-button" onclick="toggleMenu()">
+            ☰
+        </button>
+    </header>
+
+    <nav id="menu" class="menu">
+        <a href="index.html">Home ♡</a>
+        <a href="words.html">Little Words 💋</a>
+        <a href="memories.html">Memories 🎀</a>
+        <a href="letters.html">Love Letters 💌</a>
+        <a href="timeline.html">Our Timeline 🦋</a>
+    </nav>
+
+    <main class="words-page">
+
+        <p class="small-title">
+            ✧ LITTLE THINGS FOR YOU ✧
+        </p>
+
+        <h1>Little Words ♡</h1>
+
+        <p class="words-subtitle">
+            Tap a word and find a little surprise.
+        </p>
+
+        <div class="word-cloud">
+
+            <button class="word-sticker kiss"
+                onclick="showMessage('kiss')">
+                💋 Kiss
+            </button>
+
+            <button class="word-sticker hug"
+                onclick="showMessage('hug')">
+                Hug ♡
+            </button>
+
+            <button class="word-sticker love"
+                onclick="showMessage('love')">
+                ♡ Love
+            </button>
+
+            <button class="word-sticker angel"
+                onclick="showMessage('angel')">
+                🪽 Angel
+            </button>
+
+            <button class="word-sticker miss"
+                onclick="showMessage('miss')">
+                Miss You 🦋
+            </button>
+
+        </div>
+
+        <div id="message-box" class="message-box">
+            <div id="message-emoji"></div>
+            <p id="message-text"></p>
+        </div>
+
+        <p class="words-footer">
+            made with love, just for you ♡
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

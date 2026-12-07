@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+< lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+html
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Lumi & Zosha ♡
+        </a>
+
+        <button class="menu-button" onclick="toggleMenu()">
+            ☰
+        </button>
+    </header>
+
+    <nav id="menu" class="menu">
+        <a href="index.html">Home ♡</a>
+        <a href="words.html">Little Words 💋</a>
+        <a href="memories.html">Memories 🎀</a>
+        <a href="letters.html">Love Letters 💌</a>
+        <a href="timeline.html">Our Timeline 🦋</a>
+    </nav>
+
+    <main class="memories-page">
+
+        <p class="small-title">✧ OUR LITTLE UNIVERSE ✧</p>
+
+        <h1>Our Memories ♡</h1>
+
+        <p class="words-subtitle">
+            Every little moment with you is magic.
+        </p>
+
+        <section class="memory-intro">
+            <span>♡</span>
+            <p>Our story, one memory at a time.</p>
+            <span>🦋</span>
+        </section>
+
+<section class="memory-gallery">
+
+  <div class="polaroid" onclick="showMemory(0)">
+        <div class="photo-placeholder">♡</div>
+        <p>our first memory</p>
+        <span>♡ forever ♡</span>
+    </>
+
+    <div class="polaroid tilted" onclick="showMemory(1)">
+        <div class="photo-placeholder">🦋</div>
+        <p>my favorite person</p>
+        <span>you & me</span>
+    </>
+
+      <div class="polaroid" onclick="showMemory(2)">
+        <div class="photo-placeholder">୨୧</div>
+        <p>little moments</p>
+        <span>made with love</span>
+    </>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
